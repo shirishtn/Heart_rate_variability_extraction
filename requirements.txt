@@ -1,0 +1,10 @@
+# Core — required
+numpy>=1.24
+scipy>=1.10
+opencv-python>=4.8       # or opencv-python-headless on RPi (smaller)
+
+# Camera — RPi only (skip on desktop)
+# picamera2>=0.3.12      # pre-installed on RPi OS Bookworm
+
+# Optional — better landmark detection (download .dat model separately)
+# dlib>=19.24
